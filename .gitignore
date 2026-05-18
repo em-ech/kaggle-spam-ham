@@ -1,0 +1,25 @@
+# Data (download from Kaggle competition page)
+ham/
+spam/
+test/
+*.npz
+
+# Course assignment PDF
+*.pdf
+
+# Old notebook iterations
+spam_ham_detector_npz.ipynb
+spam_ham_detector-feature_engineering.ipynb
+
+# Misc submission iterations (keep only the final tuned ones)
+submission_2026-05-03-13-40.csv
+submission2026-05-03-13-41.csv
+
+# System / IDE
+.DS_Store
+.claude/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
